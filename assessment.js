@@ -1,16 +1,20 @@
+const userNameInput = document.getElementById('user-name');
+const assessmentBtn = document.getElementById('assessment-btn');
+const resultArea = document.getElementById('result-area');
+
 assessmentBtn.onclick = () => {
   const userName = userNameInput.value;
 
-  // 名前が入力されていない場合は処理を中断
+  // 名前が未入力の場合は処理を終了
   if (userName.length === 0) {
     return;
   }
 
-  // ★「本田」と入力された場合の確定処理
+  // 「本田」の場合の処理
   if (userName === '本田') {
     resultArea.innerText = '本田の強みはエドモンドです。本田を使いましょう。';
     resultArea.style.display = 'block';
-    return; // ここで処理を終了し、下の計算を行わない
+    return;
   }
 
   // 通常の診断結果パターン
